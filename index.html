@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Purusothaman R – Full Stack .NET Developer specializing in ASP.NET Core, C#, SQL Server, React.js, and enterprise web applications." />
+  <meta name="keywords" content="Purusothaman R, .NET Developer, Full Stack Developer, ASP.NET Core, C#, SQL Server, React.js, Coimbatore" />
+  <meta name="author" content="Purusothaman R" />
+  <meta property="og:title" content="Purusothaman R | Full Stack .NET Developer" />
+  <meta property="og:description" content="Enterprise-grade .NET Developer building fast, scalable, and maintainable web applications." />
+  <title>Purusothaman R | Full Stack .NET Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-mode" data-theme="dark">
+
+  <!-- ===================== CUSTOM CURSOR ===================== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ===================== LOADER ===================== -->
+  <div class="loader-overlay" id="loader">
+    <div class="loader-content">
+      <span class="loader-logo">P<span>R</span></span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Compiling portfolio...</p>
+    </div>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Go to home">
+        <span class="logo-bracket">&lt;</span>PR<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <!-- Dark/Light mode toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode" title="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <!-- Mobile hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="home" aria-label="Hero section">
+    <!-- Particle canvas background -->
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="mono">// available for work</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line">Purusothaman</span>
+        <span class="name-line accent-text">R</span>
+      </h1>
+      <h2 class="hero-role">
+        <span class="static-text">I build </span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="typed-cursor" aria-hidden="true">|</span>
+      </h2>
+      <p class="hero-intro">
+        Full Stack .NET Developer crafting enterprise-grade web applications,
+        RESTful APIs, and data-driven solutions with ASP.NET Core, C#, and SQL Server.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-rocket"></i> View Projects
+        </a>
+        <a href="file:///C:/Users/purus/OneDrive/Desktop/Purusothaman_R_NET_Developer_ATS_1.pdf" class="btn btn-outline" download>
+          <i class="fas fa-download"></i> Download Resume
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="2">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Years Exp.</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="10">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projects Done</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="100">0</span><span class="stat-plus">%</span>
+          <span class="stat-label">On-Time Delivery</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="code-block glass">
+        <div class="code-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="mono code-title">Developer.cs</span>
+        </div>
+        <pre class="code-body"><code><span class="kw">public class</span> <span class="cl">Purusothaman</span>
+{
+  <span class="kw">public string</span> Role <span class="op">=</span> <span class="str">"Full Stack Dev"</span>;
+  <span class="kw">public string[]</span> Stack <span class="op">=</span> {
+    <span class="str">"ASP.NET Core"</span>, <span class="str">"C#"</span>,
+    <span class="str">"SQL Server"</span>, <span class="str">"React.js"</span>
+  };
+  <span class="kw">public bool</span> OpenToWork <span class="op">=</span> <span class="kw">true</span>;
+}</code></pre>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-label="Scroll down">
+      <span class="scroll-line"></span>
+      <span class="mono scroll-text">scroll</span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section class="section" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow mono">// 01 about</span>
+        <h2 class="section-title" id="about-heading">Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Profile image column -->
+        <div class="about-image-col reveal">
+          <div class="profile-frame">
+            <div class="profile-photo-wrap" aria-label="Purusothaman R profile photo">
+              <img src="profile.jpg" alt="Purusothaman R" class="profile-photo" />
+              <div class="profile-ring ring-1"></div>
+              <div class="profile-ring ring-2"></div>
+              <div class="profile-ring ring-3"></div>
+            </div>
+            <div class="profile-badge">
+              <i class="fas fa-code"></i>
+              <span>.NET Dev</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text column -->
+        <div class="about-text-col reveal">
+          <p class="about-lead">
+            Results-driven developer with a passion for building robust, scalable systems that
+            solve real business problems.
+          </p>
+          <p class="about-body">
+            From architecting Loan Management Systems with RBAC workflows to engineering AI-powered
+            defect detection pipelines, I bring full ownership to every project — from requirements
+            gathering through production deployment. I thrive in Agile environments and take pride
+            in clean, well-documented code.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-card glass">
+              <i class="fas fa-layer-group highlight-icon"></i>
+              <div>
+                <strong>Enterprise Applications</strong>
+                <p>LAMS, ERP dashboards, appraisal systems</p>
+              </div>
+            </div>
+            <div class="highlight-card glass">
+              <i class="fas fa-robot highlight-icon"></i>
+              <div>
+                <strong>AI / ML Integration</strong>
+                <p>YOLO-V8 defect detection pipeline</p>
+              </div>
+            </div>
+            <div class="highlight-card glass">
+              <i class="fas fa-users highlight-icon"></i>
+              <div>
+                <strong>Agile Leadership</strong>
+                <p>Sprint planning, backlog grooming, cross-team liaison</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-info-grid">
+            <div class="info-row"><span class="info-label mono">Name</span><span>Purusothaman R</span></div>
+            <div class="info-row"><span class="info-label mono">Location</span><span>Coimbatore, TN</span></div>
+            <div class="info-row"><span class="info-label mono">Email</span><a href="mailto:purusop803@gmail.com">purusop803@gmail.com</a></div>
+            <div class="info-row"><span class="info-label mono">Phone</span><a href="tel:+918870689146">+91 88706 89146</a></div>
+            <div class="info-row"><span class="info-label mono">Degree</span><span>MCA – Srinivasan College</span></div>
+            <div class="info-row"><span class="info-label mono">Status</span><span class="status-badge"><i class="fas fa-circle status-dot"></i> Open to Work</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS SECTION ===================== -->
+  <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow mono">// 02 skills</span>
+        <h2 class="section-title" id="skills-heading">Tech Stack</h2>
+      </div>
+
+      <!-- Category tabs -->
+      <div class="skills-tabs reveal" role="tablist" aria-label="Skill categories">
+        <button class="tab-btn active" data-tab="backend" role="tab" aria-selected="true">Back-End</button>
+        <button class="tab-btn" data-tab="frontend" role="tab" aria-selected="false">Front-End</button>
+        <button class="tab-btn" data-tab="database" role="tab" aria-selected="false">Database</button>
+        <button class="tab-btn" data-tab="tools" role="tab" aria-selected="false">Tools & AI</button>
+      </div>
+
+      <!-- Back-End -->
+      <div class="skills-panel active" id="tab-backend" role="tabpanel">
+        <div class="skills-grid">
+          <div class="skill-card glass reveal" data-skill="ASP.NET Core" data-pct="92">
+            <div class="skill-icon-wrap"><i class="fab fa-windows skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header">
+                <span class="skill-name">ASP.NET Core</span>
+                <span class="skill-pct mono">92%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 92%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-skill="C#" data-pct="90">
+            <div class="skill-icon-wrap"><span class="skill-icon-text mono">C#</span></div>
+            <div class="skill-info">
+              <div class="skill-header">
+                <span class="skill-name">C#</span>
+                <span class="skill-pct mono">90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 90%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-skill="Entity Framework" data-pct="85">
+            <div class="skill-icon-wrap"><i class="fas fa-database skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header">
+                <span class="skill-name">Entity Framework</span>
+                <span class="skill-pct mono">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 85%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-skill="Web API / REST" data-pct="88">
+            <div class="skill-icon-wrap"><i class="fas fa-plug skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header">
+                <span class="skill-name">Web API / REST</span>
+                <span class="skill-pct mono">88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 88%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-skill="Web Forms" data-pct="88">
+            <div class="skill-icon-wrap"><i class="fas fa-file-code skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header">
+                <span class="skill-name">ASP.NET Web Forms</span>
+                <span class="skill-pct mono">88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 88%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-skill="LINQ" data-pct="82">
+            <div class="skill-icon-wrap"><i class="fas fa-filter skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header">
+                <span class="skill-name">LINQ</span>
+                <span class="skill-pct mono">82%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 82%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Front-End -->
+      <div class="skills-panel" id="tab-frontend" role="tabpanel">
+        <div class="skills-grid">
+          <div class="skill-card glass reveal" data-pct="88">
+            <div class="skill-icon-wrap"><i class="fab fa-react skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">React.js</span><span class="skill-pct mono">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 88%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="85">
+            <div class="skill-icon-wrap"><i class="fab fa-js skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">JavaScript ES6+</span><span class="skill-pct mono">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 85%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="80">
+            <div class="skill-icon-wrap"><span class="skill-icon-text mono" style="font-size:0.75rem">TS</span></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">TypeScript</span><span class="skill-pct mono">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 80%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="92">
+            <div class="skill-icon-wrap"><i class="fab fa-html5 skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">HTML5 / CSS3</span><span class="skill-pct mono">92%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 92%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="87">
+            <div class="skill-icon-wrap"><i class="fab fa-bootstrap skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">Bootstrap</span><span class="skill-pct mono">87%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 87%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="80">
+            <div class="skill-icon-wrap"><i class="fab fa-redux skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">Redux / Material-UI</span><span class="skill-pct mono">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 80%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Database -->
+      <div class="skills-panel" id="tab-database" role="tabpanel">
+        <div class="skills-grid">
+          <div class="skill-card glass reveal" data-pct="90">
+            <div class="skill-icon-wrap"><i class="fas fa-server skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">SQL Server</span><span class="skill-pct mono">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 90%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="85">
+            <div class="skill-icon-wrap"><i class="fas fa-code-branch skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">T-SQL / Stored Procs</span><span class="skill-pct mono">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 85%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="75">
+            <div class="skill-icon-wrap"><i class="fas fa-leaf skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">MySQL</span><span class="skill-pct mono">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 75%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="80">
+            <div class="skill-icon-wrap"><i class="fas fa-magnifying-glass-chart skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">CTEs / Query Optimization</span><span class="skill-pct mono">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 80%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools & AI -->
+      <div class="skills-panel" id="tab-tools" role="tabpanel">
+        <div class="skills-grid">
+          <div class="skill-card glass reveal" data-pct="88">
+            <div class="skill-icon-wrap"><i class="fab fa-git-alt skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">Git / GitHub</span><span class="skill-pct mono">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 88%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="82">
+            <div class="skill-icon-wrap"><i class="fas fa-brain skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">Python / YOLO-V8</span><span class="skill-pct mono">82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 82%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="85">
+            <div class="skill-icon-wrap"><i class="fas fa-file-excel skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">ClosedXML / iTextSharp</span><span class="skill-pct mono">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 85%"></div></div>
+            </div>
+          </div>
+          <div class="skill-card glass reveal" data-pct="87">
+            <div class="skill-icon-wrap"><i class="fas fa-people-group skill-icon"></i></div>
+            <div class="skill-info">
+              <div class="skill-header"><span class="skill-name">Agile / Scrum</span><span class="skill-pct mono">87%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="--target: 87%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS SECTION ===================== -->
+  <section class="section" id="projects" aria-labelledby="projects-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow mono">// 03 projects</span>
+        <h2 class="section-title" id="projects-heading">Selected Work</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card glass reveal" aria-label="Loan Application Management System project">
+          <div class="project-img" style="background: linear-gradient(135deg,#6366f1 0%,#22d3ee 100%)">
+            <div class="project-img-icon"><i class="fas fa-landmark"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="proj-btn" aria-label="View demo"><i class="fas fa-eye"></i> Demo</a>
+              <a href="#" class="proj-btn" aria-label="View code on GitHub"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Featured</span>
+            <h3 class="project-title">Loan Application Management System</h3>
+            <p class="project-desc">
+              End-to-end loan lifecycle system with RBAC for Admin, Loan Officer, and Applicant roles. Includes
+              dynamic eligibility calculation, credit score API integration, and approval workflows that cut
+              manual assessment effort by 30%.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">ASP.NET Core</span>
+              <span class="stack-tag">C#</span>
+              <span class="stack-tag">SQL Server</span>
+              <span class="stack-tag">Entity Framework</span>
+              <span class="stack-tag">Bootstrap</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card glass reveal" aria-label="Employee Appraisal System project">
+          <div class="project-img" style="background: linear-gradient(135deg,#8b5cf6 0%,#f43f5e 100%)">
+            <div class="project-img-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="proj-btn"><i class="fas fa-eye"></i> Demo</a>
+              <a href="#" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Full Stack</span>
+            <h3 class="project-title">Employee Appraisal System</h3>
+            <p class="project-desc">
+              Credit-based appraisal platform with multi-level feedback loops and a reporting dashboard. Improved
+              HR evaluation accuracy by 15% and reduced processing time significantly.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">ASP.NET Core</span>
+              <span class="stack-tag">C#</span>
+              <span class="stack-tag">SQL Server</span>
+              <span class="stack-tag">JavaScript</span>
+              <span class="stack-tag">CSS3</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card glass reveal" aria-label="POS Billing Software project">
+          <div class="project-img" style="background: linear-gradient(135deg,#0ea5e9 0%,#10b981 100%)">
+            <div class="project-img-icon"><i class="fas fa-cash-register"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="proj-btn"><i class="fas fa-eye"></i> Demo</a>
+              <a href="#" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Web App</span>
+            <h3 class="project-title">POS Billing Software</h3>
+            <p class="project-desc">
+              Point-of-sale billing solution with real-time inventory sync, invoice generation, daily sales
+              reports, and Excel export via ClosedXML. Designed for retail and hospitality workflows.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">ASP.NET Web Forms</span>
+              <span class="stack-tag">C#</span>
+              <span class="stack-tag">SQL Server</span>
+              <span class="stack-tag">ClosedXML</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card glass reveal" aria-label="Rice Kernel Defect Detection AI project">
+          <div class="project-img" style="background: linear-gradient(135deg,#f59e0b 0%,#ef4444 100%)">
+            <div class="project-img-icon"><i class="fas fa-microscope"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="proj-btn"><i class="fas fa-eye"></i> Demo</a>
+              <a href="#" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">AI / ML</span>
+            <h3 class="project-title">Rice Kernel Defect Detection</h3>
+            <p class="project-desc">
+              Deep learning pipeline using YOLO-V8 for multi-class defect detection in collaboration with IITMI.
+              Achieved 20% accuracy improvement over baseline through hyperparameter tuning and dataset augmentation.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">YOLO-V8</span>
+              <span class="stack-tag">MySQL</span>
+              <span class="stack-tag">JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card glass reveal" aria-label="Inventory Management System project">
+          <div class="project-img" style="background: linear-gradient(135deg,#06b6d4 0%,#6366f1 100%)">
+            <div class="project-img-icon"><i class="fas fa-boxes-stacked"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="proj-btn"><i class="fas fa-eye"></i> Demo</a>
+              <a href="#" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Web App</span>
+            <h3 class="project-title">Inventory Management System</h3>
+            <p class="project-desc">
+              Full-featured inventory solution with stock tracking, low-stock alerts, supplier management,
+              purchase orders, and PDF report generation using iTextSharp.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">ASP.NET Core</span>
+              <span class="stack-tag">C#</span>
+              <span class="stack-tag">SQL Server</span>
+              <span class="stack-tag">iTextSharp</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card glass reveal" aria-label="Sri Abhirami Matrimony project">
+          <div class="project-img" style="background: linear-gradient(135deg,#ec4899 0%,#f97316 100%)">
+            <div class="project-img-icon"><i class="fas fa-heart"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="proj-btn"><i class="fas fa-eye"></i> Demo</a>
+              <a href="#" class="proj-btn"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Platform</span>
+            <h3 class="project-title">Sri Abhirami Matrimony</h3>
+            <p class="project-desc">
+              Modern matrimonial platform with glassmorphism UI, animated registration flow, database-driven
+              gallery with lightbox, and advanced match filtering built on ASP.NET Web Forms.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">ASP.NET Web Forms</span>
+              <span class="stack-tag">C#</span>
+              <span class="stack-tag">SQL Server</span>
+              <span class="stack-tag">CSS3</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE TIMELINE ===================== -->
+  <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow mono">// 04 experience</span>
+        <h2 class="section-title" id="experience-heading">Career Timeline</h2>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item reveal" data-side="right">
+          <div class="timeline-node">
+            <i class="fas fa-briefcase"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <span class="timeline-date mono">2025 – 2026</span>
+              <span class="timeline-badge current">Current</span>
+            </div>
+            <h3 class="timeline-role">.NET Developer</h3>
+            <p class="timeline-company"><i class="fas fa-building"></i> Kalpavruksha IT Solution · Coimbatore</p>
+            <ul class="timeline-points">
+              <li>Architected full-featured Loan Application Management System with RBAC and approval workflows.</li>
+              <li>Led cross-functional Agile/Scrum teams; conducted sprint planning and backlog grooming.</li>
+              <li>Integrated RESTful APIs for credit score verification and document validation pipelines.</li>
+              <li>Built reusable component libraries reducing resource overhead by ~15%.</li>
+              <li>Managed end-to-end project lifecycles achieving 100% on-time delivery.</li>
+            </ul>
+            <div class="timeline-stack">
+              <span class="stack-tag">ASP.NET Core</span>
+              <span class="stack-tag">C#</span>
+              <span class="stack-tag">SQL Server</span>
+              <span class="stack-tag">React.js</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-side="left">
+          <div class="timeline-node">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <span class="timeline-date mono">Mar 2023 – Aug 2024</span>
+            </div>
+            <h3 class="timeline-role">Trainee Developer</h3>
+            <p class="timeline-company"><i class="fas fa-building"></i> Besant Technologies · Coimbatore</p>
+            <ul class="timeline-points">
+              <li>Built responsive UI components with HTML5, CSS3, and JavaScript ES6+ — boosting user engagement by 20%.</li>
+              <li>Applied lazy loading, code splitting, and asset compression to cut page-load times by 25%.</li>
+              <li>Designed and delivered the Employee Appraisal System with a credit-based scoring model.</li>
+              <li>Maintained zero critical post-release defects under tight sprint deadlines.</li>
+            </ul>
+            <div class="timeline-stack">
+              <span class="stack-tag">HTML5</span>
+              <span class="stack-tag">CSS3</span>
+              <span class="stack-tag">JavaScript</span>
+              <span class="stack-tag">ASP.NET</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-side="right">
+          <div class="timeline-node">
+            <i class="fas fa-user-graduate"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <span class="timeline-date mono">Graduated May 2023</span>
+            </div>
+            <h3 class="timeline-role">Master of Computer Applications (MCA)</h3>
+            <p class="timeline-company"><i class="fas fa-school"></i> Srinivasan College of Arts & Science</p>
+            <ul class="timeline-points">
+              <li>CGPA: 8.4 — Graduated with distinction.</li>
+              <li>Collaborated with IITMI on AI-based Rice Kernel Defect Detection using YOLO-V8.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" data-side="left">
+          <div class="timeline-node">
+            <i class="fas fa-book"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="timeline-header">
+              <span class="timeline-date mono">Graduated May 2021</span>
+            </div>
+            <h3 class="timeline-role">Bachelor of Computer Applications (BCA)</h3>
+            <p class="timeline-company"><i class="fas fa-school"></i> Thanthai Hans Roever College</p>
+            <ul class="timeline-points">
+              <li>CGPA: 6.5 — Built foundational programming, algorithms, and database skills.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES SECTION ===================== -->
+  <section class="section" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow mono">// 05 services</span>
+        <h2 class="section-title" id="services-heading">What I Offer</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card glass reveal">
+          <div class="service-icon-wrap">
+            <i class="fas fa-globe service-icon"></i>
+          </div>
+          <h3 class="service-title">Web Development</h3>
+          <p class="service-desc">
+            End-to-end web applications using ASP.NET Core MVC, Web Forms, and React.js — from UI design
+            through backend API and database layer.
+          </p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> ASP.NET Core / MVC</li>
+            <li><i class="fas fa-check"></i> React.js SPAs</li>
+            <li><i class="fas fa-check"></i> Responsive UI / Bootstrap</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass reveal">
+          <div class="service-icon-wrap">
+            <i class="fas fa-code service-icon"></i>
+          </div>
+          <h3 class="service-title">Software Development</h3>
+          <p class="service-desc">
+            Enterprise-grade software solutions with clean architecture, RBAC workflows, RESTful API
+            integration, and Agile delivery.
+          </p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Business Logic & RBAC</li>
+            <li><i class="fas fa-check"></i> RESTful API Integration</li>
+            <li><i class="fas fa-check"></i> SDLC Management</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass reveal">
+          <div class="service-icon-wrap">
+            <i class="fas fa-database service-icon"></i>
+          </div>
+          <h3 class="service-title">Database Design</h3>
+          <p class="service-desc">
+            Normalized SQL Server database design with stored procedures, CTEs, query optimization,
+            and Excel / PDF report generation.
+          </p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> SQL Server / T-SQL</li>
+            <li><i class="fas fa-check"></i> Stored Procedures / CTEs</li>
+            <li><i class="fas fa-check"></i> ClosedXML / iTextSharp Reports</li>
+          </ul>
+        </div>
+
+        <div class="service-card glass reveal">
+          <div class="service-icon-wrap">
+            <i class="fas fa-mobile-screen service-icon"></i>
+          </div>
+          <h3 class="service-title">Mobile App Development</h3>
+          <p class="service-desc">
+            Cross-platform and responsive mobile-first web apps with PWA capabilities, offline support,
+            and optimized performance.
+          </p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Mobile-First Responsive Design</li>
+            <li><i class="fas fa-check"></i> PWA / Offline Capabilities</li>
+            <li><i class="fas fa-check"></i> Performance Optimization</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow mono">// 06 contact</span>
+        <h2 class="section-title" id="contact-heading">Get In Touch</h2>
+        <p class="section-subtitle">Have a project in mind or just want to talk tech? I'm always up for a conversation.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <div class="contact-card glass">
+            <i class="fas fa-envelope contact-icon"></i>
+            <div>
+              <span class="contact-label mono">Email</span>
+              <a href="mailto:purusop803@gmail.com" class="contact-value">purusop803@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card glass">
+            <i class="fas fa-phone contact-icon"></i>
+            <div>
+              <span class="contact-label mono">Phone</span>
+              <a href="tel:+918870689146" class="contact-value">+91 88706 89146</a>
+            </div>
+          </div>
+          <div class="contact-card glass">
+            <i class="fas fa-location-dot contact-icon"></i>
+            <div>
+              <span class="contact-label mono">Location</span>
+              <span class="contact-value">Coimbatore, Tamil Nadu, India</span>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://linkedin.com/in/purusothaman-r" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn profile">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="social-btn" aria-label="GitHub profile">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:purusop803@gmail.com" class="social-btn" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3D Contact Form -->
+        <div class="form-3d-scene reveal" id="form3dScene">
+          <div class="form-3d-card" id="form3dCard">
+            <!-- FRONT: the form -->
+            <div class="form-3d-face form-3d-front">
+              <div class="form-3d-header">
+                <div class="form-3d-icon-ring">
+                  <i class="fas fa-envelope-open-text"></i>
+                </div>
+                <h3>Send a Message</h3>
+                <p class="mono" style="font-size:0.78rem;color:var(--clr-muted)">I'll reply within 24 hrs</p>
+              </div>
+              <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+                <div class="form-row">
+                  <div class="form-group floating">
+                    <input type="text" id="fname" name="from_fname" class="form-input" placeholder=" " required autocomplete="off" />
+                    <label for="fname" class="float-label">First Name</label>
+                  </div>
+                  <div class="form-group floating">
+                    <input type="text" id="lname" name="from_lname" class="form-input" placeholder=" " required autocomplete="off" />
+                    <label for="lname" class="float-label">Last Name</label>
+                  </div>
+                </div>
+                <div class="form-group floating">
+                  <input type="email" id="email" name="reply_to" class="form-input" placeholder=" " required autocomplete="off" />
+                  <label for="email" class="float-label">Email Address</label>
+                </div>
+                <div class="form-group floating">
+                  <input type="text" id="subject" name="subject" class="form-input" placeholder=" " required autocomplete="off" />
+                  <label for="subject" class="float-label">Subject</label>
+                </div>
+                <div class="form-group floating">
+                  <textarea id="message" name="message" class="form-input form-textarea" placeholder=" " rows="4" required></textarea>
+                  <label for="message" class="float-label">Message</label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full btn-send-3d" id="sendBtn">
+                  <span class="btn-send-inner">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                  </span>
+                </button>
+                <div class="form-error" id="formError" aria-live="polite"></div>
+              </form>
+            </div>
+            <!-- BACK: success state -->
+            <div class="form-3d-face form-3d-back">
+              <div class="success-3d-content">
+                <div class="success-icon-wrap">
+                  <svg viewBox="0 0 80 80" class="success-circle-svg">
+                    <circle cx="40" cy="40" r="36" fill="none" stroke="var(--clr-success)" stroke-width="3" stroke-dasharray="226" stroke-dashoffset="226" class="success-circle-path"/>
+                    <polyline points="22,40 34,52 58,28" fill="none" stroke="var(--clr-success)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="60" stroke-dashoffset="60" class="success-check-path"/>
+                  </svg>
+                </div>
+                <h3 class="success-title">Message Sent!</h3>
+                <p class="success-msg">Thanks for reaching out, I'll get back to you shortly at your email.</p>
+                <button class="btn btn-outline" id="sendAnother" style="margin-top:1.5rem">
+                  <i class="fas fa-redo"></i> Send Another
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" aria-label="Footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="nav-logo"><span class="logo-bracket">&lt;</span>PR<span class="logo-bracket">/&gt;</span></span>
+          <p>Full Stack .NET Developer crafting scalable, enterprise-grade web solutions.</p>
+          <div class="social-links">
+            <a href="https://linkedin.com/in/purusothaman-r" target="_blank" rel="noopener noreferrer" class="social-btn sm" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn sm" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:purusop803@gmail.com" class="social-btn sm" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4 class="footer-heading mono">Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4 class="footer-heading mono">Explore</h4>
+          <ul>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="Purusothaman_R_NET_Developer_ATS_1.pdf" download>Download CV</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4 class="footer-heading mono">Certifications</h4>
+          <ul>
+            <li><span>Full-Stack Java Developer</span></li>
+            <li><span>AI & Machine Learning</span></li>
+            <li><span>Microsoft Office Specialist</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mono">© 2026 Purusothaman R. Built with &lt;3 and C#.</p>
+        <p class="mono footer-credit">Designed & Developed by Purusothaman R</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BACK TO TOP ===================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
